@@ -1,0 +1,799 @@
+[
+ {
+  "group": "Global fashion and beauty",
+  "id": "lvmh",
+  "name": "LVMH",
+  "wiki": "LVMH"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "kering",
+  "name": "Kering",
+  "wiki": "Kering"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "louisvuitton",
+  "name": "Louis Vuitton",
+  "wiki": "Louis Vuitton"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "dior",
+  "name": "Dior",
+  "wiki": "Dior",
+  "si": "dior"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "gucci",
+  "name": "Gucci",
+  "wiki": "Gucci"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "chanel",
+  "name": "Chanel",
+  "wiki": "Chanel"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "hermes",
+  "name": "Hermès",
+  "wiki": "Hermès",
+  "si": "hermes"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "prada",
+  "name": "Prada",
+  "wiki": "Prada"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "burberry",
+  "name": "Burberry",
+  "wiki": "Burberry"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "fenty",
+  "name": "Fenty Beauty",
+  "wiki": "Fenty Beauty"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "skims",
+  "name": "Skims",
+  "wiki": "Skims"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "desigual",
+  "name": "Desigual",
+  "wiki": "Desigual"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "zara",
+  "name": "Zara",
+  "wiki": "Zara (retailer)",
+  "si": "zara"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "hm",
+  "name": "H&M",
+  "wiki": "H&M"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "nike",
+  "name": "Nike",
+  "wiki": "Nike, Inc.",
+  "si": "nike"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "adidas",
+  "name": "Adidas",
+  "wiki": "Adidas",
+  "si": "adidas"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "puma",
+  "name": "Puma",
+  "wiki": "Puma (brand)",
+  "si": "puma"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "farfetch",
+  "name": "Farfetch",
+  "wiki": "Farfetch",
+  "si": "farfetch"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "cartier",
+  "name": "Cartier",
+  "wiki": "Cartier (jeweler)"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "tiffany",
+  "name": "Tiffany & Co.",
+  "wiki": "Tiffany & Co."
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "shein",
+  "name": "Shein",
+  "wiki": "Shein",
+  "decoy": true,
+  "note": "fast fashion, design-copying allegations"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "fashionnova",
+  "name": "Fashion Nova",
+  "wiki": "Fashion Nova",
+  "decoy": true,
+  "note": "fast fashion, copying allegations"
+ },
+ {
+  "group": "Global fashion and beauty",
+  "id": "plt",
+  "name": "PrettyLittleThing",
+  "wiki": "PrettyLittleThing",
+  "decoy": true,
+  "note": "fast fashion"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "vlisco",
+  "name": "Vlisco",
+  "wiki": "Vlisco"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "maxhosa",
+  "name": "Maxhosa Africa",
+  "wiki": "MaXhosa Africa"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "thebemagugu",
+  "name": "Thebe Magugu"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "orangeculture",
+  "name": "Orange Culture",
+  "wiki": "Orange Culture"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "tongoro",
+  "name": "Tongoro",
+  "wiki": "Tongoro"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "lisafolawiyo",
+  "name": "Lisa Folawiyo"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "kennethize",
+  "name": "Kenneth Ize"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "lukhanyomdingi",
+  "name": "Lukhanyo Mdingi"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "richmnisi",
+  "name": "Rich Mnisi"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "kikoromeo",
+  "name": "KikoRomeo"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "adeledejak",
+  "name": "Adèle Dejak"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "lemlem",
+  "name": "Lemlem",
+  "wiki": "Lemlem"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "christiebrown",
+  "name": "Christie Brown"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "imaneayissi",
+  "name": "Imane Ayissi"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "studio189",
+  "name": "Studio 189"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "efi",
+  "name": "Ethical Fashion Initiative"
+ },
+ {
+  "group": "African fashion houses",
+  "id": "aaf",
+  "name": "Arise Fashion Week"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "umg",
+  "name": "Universal Music Group",
+  "wiki": "Universal Music Group"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "sonymusic",
+  "name": "Sony Music",
+  "wiki": "Sony Music",
+  "si": "sony"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "warner",
+  "name": "Warner Music Group",
+  "wiki": "Warner Music Group"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "mavin",
+  "name": "Mavin Records",
+  "wiki": "Mavin Records"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "chocolatecity",
+  "name": "Chocolate City",
+  "wiki": "Chocolate City (music label)"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "boomplay",
+  "name": "Boomplay",
+  "wiki": "Boomplay"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "spotify",
+  "name": "Spotify",
+  "wiki": "Spotify",
+  "si": "spotify"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "applemusic",
+  "name": "Apple Music",
+  "wiki": "Apple Music",
+  "si": "applemusic"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "audiomack",
+  "name": "Audiomack",
+  "wiki": "Audiomack",
+  "si": "audiomack"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "mdundo",
+  "name": "Mdundo"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "youtube",
+  "name": "YouTube",
+  "wiki": "YouTube",
+  "si": "youtube"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "tiktok",
+  "name": "TikTok",
+  "wiki": "TikTok",
+  "si": "tiktok"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "netflix",
+  "name": "Netflix",
+  "wiki": "Netflix",
+  "si": "netflix"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "showmax",
+  "name": "Showmax",
+  "wiki": "Showmax"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "multichoice",
+  "name": "MultiChoice",
+  "wiki": "MultiChoice"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "disney",
+  "name": "Disney",
+  "wiki": "The Walt Disney Company"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "primevideo",
+  "name": "Prime Video",
+  "wiki": "Amazon Prime Video"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "livenation",
+  "name": "Live Nation",
+  "file": "Live Nation Entertainment logo.svg"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "recordingacademy",
+  "name": "Recording Academy (Grammys)",
+  "wiki": "Recording Academy"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "afronation",
+  "name": "Afro Nation"
+ },
+ {
+  "group": "Music, film and entertainment",
+  "id": "trace",
+  "name": "Trace",
+  "wiki": "Trace TV"
+ },
+ {
+  "group": "Sport",
+  "id": "fifa",
+  "name": "FIFA",
+  "wiki": "FIFA",
+  "si": "fifa"
+ },
+ {
+  "group": "Sport",
+  "id": "ioc",
+  "name": "Olympics (IOC)",
+  "wiki": "International Olympic Committee"
+ },
+ {
+  "group": "Sport",
+  "id": "premierleague",
+  "name": "Premier League",
+  "wiki": "Premier League",
+  "si": "premierleague"
+ },
+ {
+  "group": "Sport",
+  "id": "nba",
+  "name": "NBA",
+  "wiki": "National Basketball Association",
+  "si": "nba"
+ },
+ {
+  "group": "Sport",
+  "id": "bal",
+  "name": "Basketball Africa League",
+  "wiki": "Basketball Africa League"
+ },
+ {
+  "group": "Sport",
+  "id": "redbull",
+  "name": "Red Bull",
+  "wiki": "Red Bull GmbH",
+  "si": "redbull"
+ },
+ {
+  "group": "Sport",
+  "id": "f1",
+  "name": "Formula 1",
+  "wiki": "Formula One",
+  "si": "f1"
+ },
+ {
+  "group": "Sport",
+  "id": "worldathletics",
+  "name": "World Athletics",
+  "wiki": "World Athletics"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "google",
+  "name": "Google",
+  "wiki": "Google",
+  "si": "google"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "meta",
+  "name": "Meta",
+  "wiki": "Meta Platforms",
+  "si": "meta"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "openai",
+  "name": "OpenAI",
+  "wiki": "OpenAI"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "anthropic",
+  "name": "Anthropic",
+  "wiki": "Anthropic",
+  "si": "anthropic"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "microsoft",
+  "name": "Microsoft",
+  "wiki": "Microsoft"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "apple",
+  "name": "Apple",
+  "wiki": "Apple Inc.",
+  "si": "apple"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "samsung",
+  "name": "Samsung",
+  "wiki": "Samsung",
+  "si": "samsung"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "nvidia",
+  "name": "Nvidia",
+  "wiki": "Nvidia",
+  "si": "nvidia"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "safaricom",
+  "name": "Safaricom",
+  "wiki": "Safaricom"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "mpesa",
+  "name": "M-Pesa",
+  "wiki": "M-Pesa"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "jumia",
+  "name": "Jumia",
+  "wiki": "Jumia"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "canva",
+  "name": "Canva",
+  "wiki": "Canva"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "shopify",
+  "name": "Shopify",
+  "wiki": "Shopify",
+  "si": "shopify"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "temu",
+  "name": "Temu",
+  "wiki": "Temu",
+  "decoy": true,
+  "note": "ultra-cheap marketplace, counterfeit concerns"
+ },
+ {
+  "group": "Tech, AI and platforms",
+  "id": "binance",
+  "name": "Binance",
+  "wiki": "Binance",
+  "decoy": true,
+  "note": "crypto exchange, regulatory trouble"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "wipo",
+  "name": "WIPO",
+  "wiki": "World Intellectual Property Organization"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "unctad",
+  "name": "UNCTAD",
+  "wiki": "United Nations Conference on Trade and Development"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "unesco",
+  "name": "UNESCO",
+  "file": "UNESCO logo English.svg"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "wto",
+  "name": "WTO",
+  "wiki": "World Trade Organization"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "au",
+  "name": "African Union",
+  "file": "Emblem of the African Union.svg"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "afcfta",
+  "name": "AfCFTA Secretariat"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "aripo",
+  "name": "ARIPO"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "afreximbank",
+  "name": "Afreximbank",
+  "wiki": "African Export–Import Bank"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "undp",
+  "name": "UNDP",
+  "wiki": "United Nations Development Programme"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "worldbank",
+  "name": "World Bank",
+  "wiki": "World Bank"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "itc",
+  "name": "International Trade Centre",
+  "wiki": "International Trade Centre"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "euipo",
+  "name": "EUIPO",
+  "wiki": "European Union Intellectual Property Office"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "inta",
+  "name": "INTA"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "commonwealth",
+  "name": "Commonwealth Secretariat",
+  "wiki": "Commonwealth Secretariat"
+ },
+ {
+  "group": "Multilaterals and IP institutions",
+  "id": "un",
+  "name": "United Nations",
+  "wiki": "United Nations",
+  "si": "unitednations"
+ },
+ {
+  "group": "Universities",
+  "id": "harvard",
+  "name": "Harvard",
+  "wiki": "Harvard University"
+ },
+ {
+  "group": "Universities",
+  "id": "oxford",
+  "name": "Oxford",
+  "wiki": "University of Oxford"
+ },
+ {
+  "group": "Universities",
+  "id": "strathmore",
+  "name": "Strathmore",
+  "wiki": "Strathmore University"
+ },
+ {
+  "group": "Universities",
+  "id": "uon",
+  "name": "University of Nairobi",
+  "wiki": "University of Nairobi"
+ },
+ {
+  "group": "Universities",
+  "id": "fordham",
+  "name": "Fordham Law",
+  "wiki": "Fordham University"
+ },
+ {
+  "group": "Universities",
+  "id": "stanford",
+  "name": "Stanford",
+  "wiki": "Stanford University"
+ },
+ {
+  "group": "Universities",
+  "id": "lse",
+  "name": "LSE",
+  "wiki": "London School of Economics"
+ },
+ {
+  "group": "Universities",
+  "id": "uct",
+  "name": "University of Cape Town",
+  "wiki": "University of Cape Town"
+ },
+ {
+  "group": "Universities",
+  "id": "columbia",
+  "name": "Columbia",
+  "wiki": "Columbia University"
+ },
+ {
+  "group": "Universities",
+  "id": "berkman",
+  "name": "Berkman Klein Center",
+  "wiki": "Berkman Klein Center for Internet & Society"
+ },
+ {
+  "group": "Universities",
+  "id": "parsons",
+  "name": "Parsons School of Design",
+  "wiki": "Parsons School of Design"
+ },
+ {
+  "group": "Universities",
+  "id": "csm",
+  "name": "Central Saint Martins",
+  "wiki": "Central Saint Martins"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "brookings",
+  "name": "Brookings",
+  "wiki": "Brookings Institution"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "chatham",
+  "name": "Chatham House",
+  "wiki": "Chatham House"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "carnegie",
+  "name": "Carnegie Endowment",
+  "wiki": "Carnegie Endowment for International Peace"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "ford",
+  "name": "Ford Foundation",
+  "wiki": "Ford Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "mcf",
+  "name": "Mastercard Foundation",
+  "wiki": "Mastercard Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "gates",
+  "name": "Gates Foundation",
+  "wiki": "Gates Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "mozilla",
+  "name": "Mozilla Foundation",
+  "wiki": "Mozilla Foundation",
+  "si": "mozilla"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "osf",
+  "name": "Open Society Foundations",
+  "wiki": "Open Society Foundations"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "cc",
+  "name": "Creative Commons",
+  "wiki": "Creative Commons",
+  "si": "creativecommons"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "britishcouncil",
+  "name": "British Council",
+  "wiki": "British Council"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "aspen",
+  "name": "Aspen Institute",
+  "wiki": "Aspen Institute"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "wef",
+  "name": "World Economic Forum",
+  "wiki": "World Economic Forum"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "rockefeller",
+  "name": "Rockefeller Foundation",
+  "wiki": "Rockefeller Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "obama",
+  "name": "Obama Foundation",
+  "wiki": "Obama Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "tef",
+  "name": "Tony Elumelu Foundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "wikimedia",
+  "name": "Wikimedia Foundation",
+  "wiki": "Wikimedia Foundation",
+  "si": "wikimediafoundation"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "ted",
+  "name": "TED",
+  "wiki": "TED (conference)",
+  "si": "ted"
+ },
+ {
+  "group": "Think tanks and foundations",
+  "id": "moibrahim",
+  "name": "Mo Ibrahim Foundation",
+  "wiki": "Mo Ibrahim Foundation"
+ }
+]

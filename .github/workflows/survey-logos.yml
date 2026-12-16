@@ -1,0 +1,33 @@
+name: Fetch survey brand-wall logos
+# Downloads logos for the private /survey brand wall (scripts/fetch-survey-logos.mjs) and commits them.
+# Runs when the brand list changes on the survey branch, or by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    branches: [survey]
+    paths: ['src/content/survey/brands.json', 'scripts/fetch-survey-logos.mjs']
+
+permissions:
+  contents: write
+
+concurrency: survey-logos
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock simple-icons@16
+      - run: node scripts/fetch-survey-logos.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/survey/logos src/content/survey/logos.json
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Survey: fetch brand-wall logos"
+          git push
