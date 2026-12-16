@@ -1,0 +1,28 @@
+---
+// Liz's private brand-discovery survey. Unlisted: noindex, kept out of the sitemap and robots.
+// Answers autosave to D1 (survey_responses) and are read by Al at /survey/results.
+import Base from '../../layouts/Base.astro';
+import Survey from '../../islands/survey/Survey';
+import { ROOMS } from '../../data/questions';
+import brandList from '../../data/brands.json';
+import logos from '../../data/logos.json';
+import '../../styles/survey.css';
+
+// Only what the page needs: decoy flags and notes stay server-side.
+const brands = (brandList as { id: string; name: string; group: string }[]).map((b) => ({
+  id: b.id,
+  name: b.name,
+  group: b.group,
+  ...((logos as Record<string, string>)[b.id] ? { logo: (logos as Record<string, string>)[b.id] } : {}),
+}));
+---
+<Base title="A fitting" description="A private questionnaire." noindex tape="none" bodyClass="sv-body">
+  <header class="sv-top">
+    <a href="/" class="sv-logo-link"><img src="/logo-9.webp" alt="Liz Lenjo" width="56" height="51" /></a>
+    <span class="sv-top-r">Private · for Liz</span>
+  </header>
+  <main id="main" class="sv-main">
+    <Survey client:load rooms={ROOMS} brands={brands} />
+    <noscript><p>This questionnaire needs JavaScript turned on.</p></noscript>
+  </main>
+</Base>

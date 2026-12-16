@@ -71,7 +71,8 @@
   "group": "Global fashion and beauty",
   "id": "desigual",
   "name": "Desigual",
-  "wiki": "Desigual"
+  "wiki": "Desigual",
+  "file": "Desigual logo 2022.svg"
  },
  {
   "group": "Global fashion and beauty",
@@ -369,7 +370,8 @@
   "group": "Music, film and entertainment",
   "id": "trace",
   "name": "Trace",
-  "wiki": "Trace TV"
+  "wiki": "Trace TV",
+  "file": "Traceurban2022.png"
  },
  {
   "group": "Sport",
@@ -488,7 +490,8 @@
   "group": "Tech, AI and platforms",
   "id": "mpesa",
   "name": "M-Pesa",
-  "wiki": "M-Pesa"
+  "wiki": "M-Pesa",
+  "file": "M-PESA.png"
  },
  {
   "group": "Tech, AI and platforms",
@@ -558,7 +561,8 @@
  {
   "group": "Multilaterals and IP institutions",
   "id": "afcfta",
-  "name": "AfCFTA Secretariat"
+  "name": "AfCFTA Secretariat",
+  "file": "African Continental Free Trade Area logo.svg"
  },
  {
   "group": "Multilaterals and IP institutions",

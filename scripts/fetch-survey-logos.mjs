@@ -1,5 +1,5 @@
 // Downloads the logos for the /survey brand wall into public/survey/logos/ and writes
-// src/content/survey/logos.json (brand id -> file). Runs in GitHub Actions (see
+// src/data/logos.json (brand id -> file). Runs in GitHub Actions (see
 // .github/workflows/survey-logos.yml), because the logos come from Wikipedia / Wikimedia
 // Commons and the simple-icons package. Brands with no usable logo get a typeset tile instead.
 // Logos are used only inside Liz's private, noindex brand-discovery survey.
@@ -8,7 +8,7 @@ import { createRequire } from 'node:module';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const require = createRequire(import.meta.url);
-const brands = JSON.parse(readFileSync('src/content/survey/brands.json', 'utf8'));
+const brands = JSON.parse(readFileSync('src/data/brands.json', 'utf8'));
 const OUT = 'public/survey/logos';
 mkdirSync(OUT, { recursive: true });
 const UA = { 'user-agent': 'LizLenjoSiteLogoFetch/1.1 (https://lizlenjo.com; one-off build script)', 'api-user-agent': 'LizLenjoSiteLogoFetch/1.1 (https://lizlenjo.com)' };
@@ -80,13 +80,13 @@ function simpleIcon(slug, id) {
   return `${id}.svg`;
 }
 
-const map = existsSync('src/content/survey/logos.json') ? JSON.parse(readFileSync('src/content/survey/logos.json', 'utf8')) : {};
+const map = existsSync('src/data/logos.json') ? JSON.parse(readFileSync('src/data/logos.json', 'utf8')) : {};
 const report = [];
 for (const b of brands) {
   if (map[b.id] && existsSync(`public${map[b.id]}`)) { report.push(`KEEP ${b.id}`); continue; }
   let got = null, how = '';
   try {
-    const file = b.file || (b.wiki ? await infoboxFile(b.wiki) : null);
+    const file = b.file || (b.wiki ? await infoboxFile(b.wiki) : null); // b.file is trusted as-is
     if (file) { got = await download(file, b.id); how = `wiki:${file}`; }
   } catch (e) { how = `error:${e.message}`; }
   if (!got && b.si) { got = simpleIcon(b.si, b.id); how = `simple-icons:${b.si}`; }
@@ -94,6 +94,6 @@ for (const b of brands) {
   report.push(`${got ? 'OK  ' : 'NONE'} ${b.id.padEnd(16)} ${how}`);
   await sleep(1200);
 }
-writeFileSync('src/content/survey/logos.json', JSON.stringify(map, null, 1) + '\n');
+writeFileSync('src/data/logos.json', JSON.stringify(map, null, 1) + '\n');
 console.log(report.join('\n'));
 console.log(`\n${Object.keys(map).length} of ${brands.length} brands have a logo.`);

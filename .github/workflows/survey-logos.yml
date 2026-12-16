@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [survey]
-    paths: ['src/content/survey/brands.json', 'scripts/fetch-survey-logos.mjs']
+    paths: ['src/data/brands.json', 'scripts/fetch-survey-logos.mjs']
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/survey/logos src/content/survey/logos.json
+          git add public/survey/logos src/data/logos.json
           git diff --cached --quiet && echo "No changes" && exit 0
           git commit -m "Survey: fetch brand-wall logos"
           git push
