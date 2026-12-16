@@ -1,0 +1,16 @@
+---
+// Al's private view of the survey answers. The page is a shell; data needs the results key.
+import Base from '../../layouts/Base.astro';
+import Results from '../../islands/survey/Results';
+import { ROOMS } from '../../data/questions';
+import '../../styles/survey.css';
+---
+<Base title="Fitting notes" description="Private." noindex tape="none" bodyClass="sv-body">
+  <header class="sv-top">
+    <a href="/" class="sv-logo-link"><img src="/logo-9.webp" alt="Liz Lenjo" width="56" height="51" /></a>
+    <span class="sv-top-r">Results · private</span>
+  </header>
+  <main id="main" class="sv-main wide">
+    <Results client:load rooms={ROOMS} />
+  </main>
+</Base>
