@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { bad, json, sameOrigin, sha256Hex } from '../../../lib/http';
-import { ID, MAX_BYTES, MAX_RESPONDENTS } from '../../../lib/survey';
+import { ensureTable, ID, MAX_BYTES, MAX_RESPONDENTS } from '../../../lib/survey';
 import { nowIso } from '../../../lib/format';
 export const prerender = false;
 
@@ -23,6 +23,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
   const answers = JSON.stringify(b.answers);
   const pos = JSON.stringify({ r: Number(b?.pos?.r) || 0, q: Number(b?.pos?.q) || 0 });
   const done = b.done === true;
+  await ensureTable(locals.runtime.env.DB);
   const hash = await sha256Hex(secret);
   const now = nowIso();
 

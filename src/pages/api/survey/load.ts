@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { bad, json, readBody, sameOrigin, sha256Hex } from '../../../lib/http';
-import { ID } from '../../../lib/survey';
+import { ensureTable, ID } from '../../../lib/survey';
 export const prerender = false;
 
 /** Resume on another device: returns the respondent's own answers when the secret matches. */
@@ -10,6 +10,7 @@ export const POST: APIRoute = async ({ request, locals }) => {
   const rid = String(b.rid ?? '');
   const secret = String(b.secret ?? '');
   if (!ID.test(rid) || !ID.test(secret)) return bad('Bad id');
+  await ensureTable(locals.runtime.env.DB);
   const row = await locals.runtime.env.DB.prepare('SELECT secret_hash, answers, pos FROM survey_responses WHERE rid = ?')
     .bind(rid)
     .first<{ secret_hash: string; answers: string; pos: string }>();
