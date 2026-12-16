@@ -39,7 +39,9 @@ export const POST: APIRoute = async ({ request, locals }) => {
     return json({ ok: true });
   }
   if (row.secret_hash !== hash) return bad('Not yours', 403);
-  const finished = done || row.status === 'finished';
+  // A finished response is a record: later edits start a new response instead.
+  if (row.status === 'finished') return bad('Finished', 409);
+  const finished = done;
   await env.DB.prepare(
     "UPDATE survey_responses SET answers = ?, pos = ?, status = ?, updated_at = ?, finished_at = CASE WHEN ? AND finished_at IS NULL THEN ? ELSE finished_at END WHERE rid = ?",
   )

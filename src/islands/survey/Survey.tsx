@@ -54,7 +54,11 @@ export default function Survey({ rooms, brands }: { rooms: Room[]; brands: WallB
   // Start: resume link in the hash, then this browser, then a fresh respondent.
   useEffect(() => {
     const m = location.hash.match(/^#resume-([a-z0-9]{16,40})-([a-z0-9]{16,40})$/);
-    const local = load();
+    // #new, or a finished run in this browser, starts a fresh response so the earlier one is kept.
+    const fresh = location.hash === '#new';
+    if (fresh) history.replaceState(null, '', location.pathname);
+    const stored = load();
+    const local = fresh || (stored?.pos && stored.pos.r >= rooms.length) ? null : stored;
     if (m) {
       const who = { rid: m[1], secret: m[2] };
       setId(who);
