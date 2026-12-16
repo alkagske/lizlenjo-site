@@ -2,7 +2,7 @@
 -- answers is JSON keyed by question id (src/content/survey/questions.ts).
 -- Read with /survey/results (needs the private results key) or:
 --   npx wrangler d1 execute DB --remote --command "SELECT * FROM survey_responses"
-CREATE TABLE survey_responses (
+CREATE TABLE IF NOT EXISTS survey_responses (
   rid          TEXT PRIMARY KEY,
   secret_hash  TEXT NOT NULL,
   answers      TEXT NOT NULL DEFAULT '{}',

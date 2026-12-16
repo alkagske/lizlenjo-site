@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import { bad, json, readBody } from '../../../lib/http';
-import { resultsKeyOk } from '../../../lib/survey';
+import { ensureTable, resultsKeyOk } from '../../../lib/survey';
 import brands from '../../../data/brands.json';
 export const prerender = false;
 
@@ -10,6 +10,7 @@ export const prerender = false;
  * returned here rather than shipped in the public survey page.
  */
 async function rows(env: Env) {
+  await ensureTable(env.DB);
   const r = await env.DB.prepare('SELECT rid, answers, pos, status, user_agent, created_at, updated_at, finished_at FROM survey_responses ORDER BY created_at').all();
   return (r.results as any[]).map((x) => ({ ...x, answers: JSON.parse(x.answers), pos: JSON.parse(x.pos) }));
 }

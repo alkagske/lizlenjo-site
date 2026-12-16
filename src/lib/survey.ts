@@ -20,3 +20,25 @@ export async function resultsKeyOk(key: unknown): Promise<boolean> {
   for (let i = 0; i < h.length; i++) diff |= h.charCodeAt(i) ^ RESULTS_KEY_SHA256.charCodeAt(i);
   return diff === 0 && h.length === RESULTS_KEY_SHA256.length;
 }
+
+/**
+ * Creates the table if the 0006 migration has not run yet (production migrations run in the
+ * deploy step and can fail separately from the deploy). Safe to call on every request.
+ */
+let ready: Promise<unknown> | null = null;
+export function ensureTable(db: D1Database): Promise<unknown> {
+  ready ??= db
+    .prepare(
+      `CREATE TABLE IF NOT EXISTS survey_responses (
+        rid TEXT PRIMARY KEY, secret_hash TEXT NOT NULL, answers TEXT NOT NULL DEFAULT '{}', pos TEXT NOT NULL DEFAULT '{}',
+        status TEXT NOT NULL DEFAULT 'started' CHECK (status IN ('started', 'finished')), user_agent TEXT NOT NULL DEFAULT '',
+        created_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')), updated_at TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ', 'now')),
+        finished_at TEXT)`,
+    )
+    .run()
+    .catch((e) => {
+      ready = null;
+      throw e;
+    });
+  return ready;
+}
