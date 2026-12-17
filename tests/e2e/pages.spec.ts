@@ -81,3 +81,11 @@ test('Sign-in page at /workroom leads into the Workroom and is kept out of searc
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
   await noOverflow(page);
 });
+
+test('CSA thought paper is served at /csa', async ({ page }) => {
+  const res = await page.goto('/csa');
+  expect(res?.status()).toBe(200);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Creative Sovereignty');
+  const pdf = await page.request.get('/csa/Creative-Sovereignty-Africa-Liz-Lenjo.pdf');
+  expect(pdf.status()).toBe(200);
+});
