@@ -86,18 +86,21 @@ h1, h2, h3 { font-weight: 400; }
   background-size: 100% 4px, 100% 9px; background-repeat: no-repeat;
 }
 .tape-fill { position: absolute; inset: 0; background: var(--cobalt); opacity: .9; transform-origin: 0 50%; transform: scaleX(0); mix-blend-mode: multiply; will-change: transform; }
-/* Christmas lights strung along the tape measure; they fade out once the page scrolls so they never cover content */
-.site-header::after {
-  content: ''; position: absolute; top: 100%; left: 0; right: 0; height: 34px; pointer-events: none;
-  background: url(/christmas-lights.svg) 50% 0 / 320px 34px repeat-x; transition: opacity .3s ease;
-}
-.site-header.is-scrolled::after { opacity: 0; }
+/* Christmas lights strung along the tape measure. The base layer is the wire and unlit bulbs; ::before and ::after
+   are the lit bulbs (red + green, gold + blue), cross-fading so they twinkle. Hidden once scrolled, so they never cover content. */
+.fairy-lights, .fairy-lights::before, .fairy-lights::after { position: absolute; left: 0; right: 0; height: 34px; background: 50% 0 / 320px 34px repeat-x; }
+.fairy-lights { top: 100%; pointer-events: none; background-image: url(/christmas-lights.svg); transition: opacity .3s ease, visibility .3s; }
+.fairy-lights::before, .fairy-lights::after { content: ''; top: 0; animation: twinkle 2.4s ease-in-out infinite alternate; }
+.fairy-lights::before { background-image: url(/christmas-lights-a.svg); }
+.fairy-lights::after { background-image: url(/christmas-lights-b.svg); animation-duration: 1.7s; animation-delay: -1.2s; }
+.site-header.is-scrolled .fairy-lights { opacity: 0; visibility: hidden; }
+@keyframes twinkle { 0%, 15% { opacity: .05; } 85%, 100% { opacity: 1; } }
 @media (max-width: 560px) {
   .site-header .bar { gap: 10px; font-size: 10px; letter-spacing: .08em; }
   .site-header nav { gap: 12px; }
   .site-header .btn-cobalt-dashed, .site-header .btn-solid-outline { padding: 8px 10px; }
   .site-header .logo img { height: 38px; }
-  .site-header::after { background-size: 208px 22px; }
+  .fairy-lights, .fairy-lights::before, .fairy-lights::after { background-size: 208px 22px; }
   .site-header .hide-sm { display: none; }
 }
 
