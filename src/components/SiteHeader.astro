@@ -11,7 +11,7 @@ const { variant = 'home', current = null } = Astro.props;
       <a href="/about" aria-current={current === 'about' ? 'page' : undefined}>About</a>
       <a href="/notes" aria-current={current === 'notes' ? 'page' : undefined}>Liz Notes</a>
     </nav>
-    <a href="/" class="logo" aria-label="Liz Lenjo, home"><img src="/logo-9.webp" alt="Liz Lenjo" width="202" height="184"></a>
+    <a href="/" class="logo" aria-label="Liz Lenjo, home"><img src="/logo-9.webp" alt="Liz Lenjo" width="202" height="184"><img src="/holly.svg" alt="" class="holly" width="512" height="512"></a>
     <nav class="right" aria-label="Speaking">
       {variant === 'notes'
         ? <a href="/#enquire" class="btn btn-solid-outline">Speaking</a>

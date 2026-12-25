@@ -79,6 +79,9 @@ h1, h2, h3 { font-weight: 400; }
 .site-header--notes .logo img { height: 40px; }
 .site-header--notes.is-scrolled .bar { height: 68px; }
 .site-header--notes.is-scrolled .logo img { height: 40px; }
+/* Christmas holly, tucked beside the "z" of the logo; sized in % so it scales with it */
+.site-header .logo { position: relative; }
+.site-header .logo img.holly { position: absolute; top: -6%; right: -14%; width: 44%; height: auto; transform: rotate(14deg); }
 .site-header nav a[aria-current='page'] { color: var(--cobalt); }
 .tape {
   position: relative; height: 10px; border-top: 1px solid var(--ink); background-color: var(--paper);
