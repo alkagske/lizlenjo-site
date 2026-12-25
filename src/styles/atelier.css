@@ -79,9 +79,6 @@ h1, h2, h3 { font-weight: 400; }
 .site-header--notes .logo img { height: 40px; }
 .site-header--notes.is-scrolled .bar { height: 68px; }
 .site-header--notes.is-scrolled .logo img { height: 40px; }
-/* Christmas holly, tucked beside the "z" of the logo; sized in % so it scales with it */
-.site-header .logo { position: relative; }
-.site-header .logo img.holly { position: absolute; top: -6%; right: -14%; width: 44%; height: auto; transform: rotate(14deg); }
 .site-header nav a[aria-current='page'] { color: var(--cobalt); }
 .tape {
   position: relative; height: 10px; border-top: 1px solid var(--ink); background-color: var(--paper);
@@ -89,11 +86,18 @@ h1, h2, h3 { font-weight: 400; }
   background-size: 100% 4px, 100% 9px; background-repeat: no-repeat;
 }
 .tape-fill { position: absolute; inset: 0; background: var(--cobalt); opacity: .9; transform-origin: 0 50%; transform: scaleX(0); mix-blend-mode: multiply; will-change: transform; }
+/* Christmas lights strung along the tape measure; they fade out once the page scrolls so they never cover content */
+.site-header::after {
+  content: ''; position: absolute; top: 100%; left: 0; right: 0; height: 34px; pointer-events: none;
+  background: url(/christmas-lights.svg) 50% 0 / 320px 34px repeat-x; transition: opacity .3s ease;
+}
+.site-header.is-scrolled::after { opacity: 0; }
 @media (max-width: 560px) {
   .site-header .bar { gap: 10px; font-size: 10px; letter-spacing: .08em; }
   .site-header nav { gap: 12px; }
   .site-header .btn-cobalt-dashed, .site-header .btn-solid-outline { padding: 8px 10px; }
   .site-header .logo img { height: 38px; }
+  .site-header::after { background-size: 208px 22px; }
   .site-header .hide-sm { display: none; }
 }
 
